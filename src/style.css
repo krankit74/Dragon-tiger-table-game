@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#game-container canvas {
+  display: block;
+}
+
+@font-face {
+    font-family: "Montserrat_Bold";
+    src: url("assets/fonts/Montserrat-Bold.otf") format("opentype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto-Black";
+    src: url("assets/fonts/Roboto-Black.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Roboto-Bold";
+    src: url("assets/fonts/Roboto-Bold.ttf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+@font-face {
+    font-family: "FuturaBold";
+    src: url("assets/fonts/FuturaBold.otf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "impact";
+    src: url("assets/fonts/impact.otf") format("truetype");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "TiroDevanagari";
+    src: url("assets/fonts/TiroDevanagariHindi-Regular.ttf") format('truetype');
+}
+
+
+
+@font-face {
+    font-family: "Noto Sans Thai";
+    src: url("assets/fonts/NotoSansThai-Regular.ttf")format('truetype');
+}
+
+ 

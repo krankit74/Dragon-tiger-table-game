@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>1 Day Dragon Tiger</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #000; display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; }
+    #game-container canvas { display: block; }
+    #loader_bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  object-fit: contain;
+}
+
+
+#loader_gif_img {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 8vw;
+  transform: translate(-50%, -50%);
+  object-fit: contain;
+}
+  </style>
+
+  
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/7.0.12/signalr.min.js"
+    integrity="sha512-rQm2bvVuqEjdaJKcVj/+bx+FnccQCHZpBIMQRJkyDACamQ12m6XuFb2aHQYgdTEnnHNIsAMeh1hODKwm2Uvy5A=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  </script>
+
+  <script 
+  src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"
+  crossorigin="anonymous" referrerpolicy="no-referrer">
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/fontfaceobserver@2.1.0/fontfaceobserver.standalone.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/plugins/spine/dist/SpinePlugin.js"></script>
+
+ <img src="assets/images/1-day-dragon-tiger-Loader.jpg" id="loader_bg"  />
+ <img src="assets/images/New_Loader_GIF.gif" id="loader_gif_img"  /> 
+
+</head>
+<body>
+  <div id="game-container"></div>
+  <script src="bundle.js"></script>
+</body>
+</html>

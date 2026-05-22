@@ -1,0 +1,1596 @@
+{
+	"textures": [
+		{
+			"image": "assets/sprite/1_Day_Dragon_Tiger_SpriteSheet-0.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2046,
+				"h": 2047
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "1.jpg",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1920,
+						"h": 1080
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1920,
+						"h": 1080
+					}
+				},
+				{
+					"filename": "dragon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 122,
+						"h": 30
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 122,
+						"h": 30
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1,
+						"w": 122,
+						"h": 30
+					}
+				},
+				{
+					"filename": "Down_Box_Hover.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 116,
+						"h": 126
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 116,
+						"h": 126
+					},
+					"frame": {
+						"x": 1923,
+						"y": 33,
+						"w": 116,
+						"h": 126
+					}
+				},
+				{
+					"filename": "Down_Box_Winner.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 116,
+						"h": 126
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 116,
+						"h": 126
+					},
+					"frame": {
+						"x": 1923,
+						"y": 161,
+						"w": 116,
+						"h": 126
+					}
+				},
+				{
+					"filename": "multi_users.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 95
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 95
+					},
+					"frame": {
+						"x": 1923,
+						"y": 289,
+						"w": 104,
+						"h": 95
+					}
+				},
+				{
+					"filename": "back_button.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 104,
+						"h": 31
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 104,
+						"h": 31
+					},
+					"frame": {
+						"x": 1923,
+						"y": 386,
+						"w": 104,
+						"h": 31
+					}
+				},
+				{
+					"filename": "off.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 99,
+						"h": 40
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 99,
+						"h": 40
+					},
+					"frame": {
+						"x": 1923,
+						"y": 419,
+						"w": 99,
+						"h": 40
+					}
+				},
+				{
+					"filename": "on.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 99,
+						"h": 40
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 99,
+						"h": 40
+					},
+					"frame": {
+						"x": 1923,
+						"y": 461,
+						"w": 99,
+						"h": 40
+					}
+				},
+				{
+					"filename": "C1.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 503,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 598,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 693,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C4.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 788,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C5.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 883,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C6.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 978,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C7.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1073,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "table-name-bg.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1920,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1920,
+						"h": 100
+					},
+					"frame": {
+						"x": 1,
+						"y": 1083,
+						"w": 1920,
+						"h": 100
+					}
+				},
+				{
+					"filename": "C8.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1168,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "side-popup1.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1123,
+						"h": 760
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1123,
+						"h": 760
+					},
+					"frame": {
+						"x": 1,
+						"y": 1263,
+						"w": 1123,
+						"h": 760
+					}
+				},
+				{
+					"filename": "1-day-dragon-tiger2.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 976,
+						"h": 488
+					},
+					"spriteSourceSize": {
+						"x": 78,
+						"y": 19,
+						"w": 795,
+						"h": 258
+					},
+					"frame": {
+						"x": 1126,
+						"y": 1185,
+						"w": 795,
+						"h": 258
+					}
+				},
+				{
+					"filename": "close_button.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 185,
+						"h": 73
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 185,
+						"h": 73
+					},
+					"frame": {
+						"x": 1,
+						"y": 1185,
+						"w": 185,
+						"h": 73
+					}
+				},
+				{
+					"filename": "menu.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 92,
+						"h": 73
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 92,
+						"h": 73
+					},
+					"frame": {
+						"x": 188,
+						"y": 1185,
+						"w": 92,
+						"h": 73
+					}
+				},
+				{
+					"filename": "tap_menu.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 92,
+						"h": 73
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 92,
+						"h": 73
+					},
+					"frame": {
+						"x": 188,
+						"y": 1185,
+						"w": 92,
+						"h": 73
+					}
+				},
+				{
+					"filename": "even.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 187,
+						"h": 70
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 187,
+						"h": 70
+					},
+					"frame": {
+						"x": 282,
+						"y": 1185,
+						"w": 187,
+						"h": 70
+					}
+				},
+				{
+					"filename": "odd.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 187,
+						"h": 70
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 187,
+						"h": 70
+					},
+					"frame": {
+						"x": 471,
+						"y": 1185,
+						"w": 187,
+						"h": 70
+					}
+				},
+				{
+					"filename": "Pair.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 187,
+						"h": 70
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 187,
+						"h": 70
+					},
+					"frame": {
+						"x": 660,
+						"y": 1185,
+						"w": 187,
+						"h": 70
+					}
+				},
+				{
+					"filename": "active_button.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 175,
+						"h": 62
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 175,
+						"h": 62
+					},
+					"frame": {
+						"x": 849,
+						"y": 1185,
+						"w": 175,
+						"h": 62
+					}
+				},
+				{
+					"filename": "tiger.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 88,
+						"h": 30
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 88,
+						"h": 30
+					},
+					"frame": {
+						"x": 1026,
+						"y": 1185,
+						"w": 88,
+						"h": 30
+					}
+				},
+				{
+					"filename": "popup_bg_arrow.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 51,
+						"h": 33
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 51,
+						"h": 33
+					},
+					"frame": {
+						"x": 1026,
+						"y": 1217,
+						"w": 51,
+						"h": 33
+					}
+				},
+				{
+					"filename": "box-popup-M.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 905,
+						"h": 173
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 905,
+						"h": 173
+					},
+					"frame": {
+						"x": 1126,
+						"y": 1445,
+						"w": 905,
+						"h": 173
+					}
+				},
+				{
+					"filename": "C9.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1263,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "how_to_play.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 56,
+						"h": 56
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 56,
+						"h": 56
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1358,
+						"w": 56,
+						"h": 56
+					}
+				},
+				{
+					"filename": "info.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 52,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 52,
+						"h": 53
+					},
+					"frame": {
+						"x": 1981,
+						"y": 1358,
+						"w": 52,
+						"h": 53
+					}
+				},
+				{
+					"filename": "view_history.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 52,
+						"h": 323
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 52,
+						"h": 323
+					},
+					"frame": {
+						"x": 1126,
+						"y": 1620,
+						"w": 52,
+						"h": 323
+					}
+				},
+				{
+					"filename": "Even_Odd_Hover.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 216,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 216,
+						"h": 100
+					},
+					"frame": {
+						"x": 1126,
+						"y": 1945,
+						"w": 216,
+						"h": 100
+					}
+				},
+				{
+					"filename": "top_winner.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 288,
+						"h": 288
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 288,
+						"h": 288
+					},
+					"frame": {
+						"x": 1180,
+						"y": 1620,
+						"w": 288,
+						"h": 288
+					}
+				},
+				{
+					"filename": "hover_mask.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 133,
+						"h": 133
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 133,
+						"h": 133
+					},
+					"frame": {
+						"x": 1344,
+						"y": 1910,
+						"w": 133,
+						"h": 133
+					}
+				},
+				{
+					"filename": "card_back.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 200,
+						"h": 265
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 200,
+						"h": 265
+					},
+					"frame": {
+						"x": 1470,
+						"y": 1620,
+						"w": 200,
+						"h": 265
+					}
+				},
+				{
+					"filename": "sofa.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 144,
+						"h": 144
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 144,
+						"h": 144
+					},
+					"frame": {
+						"x": 1479,
+						"y": 1887,
+						"w": 144,
+						"h": 144
+					}
+				},
+				{
+					"filename": "Bet_Cancelled_Popup_Common.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 415,
+						"h": 97
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 415,
+						"h": 97
+					},
+					"frame": {
+						"x": 1625,
+						"y": 1887,
+						"w": 415,
+						"h": 97
+					}
+				},
+				{
+					"filename": "close_btn.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 175,
+						"h": 60
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 175,
+						"h": 60
+					},
+					"frame": {
+						"x": 1625,
+						"y": 1986,
+						"w": 175,
+						"h": 60
+					}
+				},
+				{
+					"filename": "bet_win_bg.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 232,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 232,
+						"h": 53
+					},
+					"frame": {
+						"x": 1802,
+						"y": 1986,
+						"w": 232,
+						"h": 53
+					}
+				},
+				{
+					"filename": "balance_bg.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 342,
+						"h": 53
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 342,
+						"h": 53
+					},
+					"frame": {
+						"x": 1672,
+						"y": 1620,
+						"w": 342,
+						"h": 53
+					}
+				},
+				{
+					"filename": "card-Hover.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 166,
+						"h": 200
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 166,
+						"h": 200
+					},
+					"frame": {
+						"x": 1672,
+						"y": 1675,
+						"w": 166,
+						"h": 200
+					}
+				},
+				{
+					"filename": "Finish_Button.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 203,
+						"h": 47
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 203,
+						"h": 47
+					},
+					"frame": {
+						"x": 1840,
+						"y": 1675,
+						"w": 203,
+						"h": 47
+					}
+				},
+				{
+					"filename": "name_tigle.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 185,
+						"h": 43
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 185,
+						"h": 43
+					},
+					"frame": {
+						"x": 1840,
+						"y": 1724,
+						"w": 185,
+						"h": 43
+					}
+				},
+				{
+					"filename": "down-box1.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 87,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 87,
+						"h": 96
+					},
+					"frame": {
+						"x": 1840,
+						"y": 1769,
+						"w": 87,
+						"h": 96
+					}
+				},
+				{
+					"filename": "down-box2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 87,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 87,
+						"h": 96
+					},
+					"frame": {
+						"x": 1929,
+						"y": 1769,
+						"w": 87,
+						"h": 96
+					}
+				}
+			]
+		},
+		{
+			"image": "assets/sprite/1_Day_Dragon_Tiger_SpriteSheet-1.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2028,
+				"h": 1983
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "Mask.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1920,
+						"h": 1080
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1920,
+						"h": 1080
+					}
+				},
+				{
+					"filename": "C10.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 1,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "C11.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 93,
+						"h": 93
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 93,
+						"h": 93
+					},
+					"frame": {
+						"x": 1923,
+						"y": 96,
+						"w": 93,
+						"h": 93
+					}
+				},
+				{
+					"filename": "down-box3.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 87,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 87,
+						"h": 96
+					},
+					"frame": {
+						"x": 1923,
+						"y": 191,
+						"w": 87,
+						"h": 96
+					}
+				},
+				{
+					"filename": "down-box4.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 87,
+						"h": 96
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 87,
+						"h": 96
+					},
+					"frame": {
+						"x": 1923,
+						"y": 289,
+						"w": 87,
+						"h": 96
+					}
+				},
+				{
+					"filename": "arrow1.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 81,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 81,
+						"h": 88
+					},
+					"frame": {
+						"x": 1923,
+						"y": 387,
+						"w": 81,
+						"h": 88
+					}
+				},
+				{
+					"filename": "arrow2.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 81,
+						"h": 88
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 81,
+						"h": 88
+					},
+					"frame": {
+						"x": 1923,
+						"y": 477,
+						"w": 81,
+						"h": 88
+					}
+				},
+				{
+					"filename": "T-Icon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 52,
+						"h": 52
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 52,
+						"h": 52
+					},
+					"frame": {
+						"x": 1923,
+						"y": 567,
+						"w": 52,
+						"h": 52
+					}
+				},
+				{
+					"filename": "D-Icon.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 52,
+						"h": 51
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 52,
+						"h": 51
+					},
+					"frame": {
+						"x": 1923,
+						"y": 621,
+						"w": 52,
+						"h": 51
+					}
+				},
+				{
+					"filename": "resize-icon-hover.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 51,
+						"h": 51
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 51,
+						"h": 51
+					},
+					"frame": {
+						"x": 1923,
+						"y": 674,
+						"w": 51,
+						"h": 51
+					}
+				},
+				{
+					"filename": "resize.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 51,
+						"h": 51
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 51,
+						"h": 51
+					},
+					"frame": {
+						"x": 1976,
+						"y": 674,
+						"w": 51,
+						"h": 51
+					}
+				},
+				{
+					"filename": "choose_bet_amount.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1832,
+						"h": 261
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1832,
+						"h": 261
+					},
+					"frame": {
+						"x": 1,
+						"y": 1083,
+						"w": 1832,
+						"h": 261
+					}
+				},
+				{
+					"filename": "normal_button.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 175,
+						"h": 62
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 175,
+						"h": 62
+					},
+					"frame": {
+						"x": 1835,
+						"y": 1083,
+						"w": 175,
+						"h": 62
+					}
+				},
+				{
+					"filename": "Card_Box_Win.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 166,
+						"h": 200
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 166,
+						"h": 200
+					},
+					"frame": {
+						"x": 1835,
+						"y": 1147,
+						"w": 166,
+						"h": 200
+					}
+				},
+				{
+					"filename": "method14.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 878,
+						"h": 501
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 878,
+						"h": 501
+					},
+					"frame": {
+						"x": 1,
+						"y": 1349,
+						"w": 878,
+						"h": 501
+					}
+				},
+				{
+					"filename": "1-day-dragon-tiger1.png",
+					"rotated": false,
+					"trimmed": true,
+					"sourceSize": {
+						"w": 976,
+						"h": 488
+					},
+					"spriteSourceSize": {
+						"x": 25,
+						"y": 20,
+						"w": 928,
+						"h": 341
+					},
+					"frame": {
+						"x": 881,
+						"y": 1346,
+						"w": 928,
+						"h": 341
+					}
+				},
+				{
+					"filename": "Even_Odd_Win.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 216,
+						"h": 100
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 216,
+						"h": 100
+					},
+					"frame": {
+						"x": 1811,
+						"y": 1349,
+						"w": 216,
+						"h": 100
+					}
+				},
+				{
+					"filename": "noBal.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1066,
+						"h": 293
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1066,
+						"h": 293
+					},
+					"frame": {
+						"x": 881,
+						"y": 1689,
+						"w": 1066,
+						"h": 293
+					}
+				},
+				{
+					"filename": "winner-btn.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 212,
+						"h": 44
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 212,
+						"h": 44
+					},
+					"frame": {
+						"x": 1811,
+						"y": 1451,
+						"w": 212,
+						"h": 44
+					}
+				},
+				{
+					"filename": "card-box.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 137,
+						"h": 170
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 137,
+						"h": 170
+					},
+					"frame": {
+						"x": 1811,
+						"y": 1497,
+						"w": 137,
+						"h": 170
+					}
+				},
+				{
+					"filename": "close_tab.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 708,
+						"h": 86
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 708,
+						"h": 86
+					},
+					"frame": {
+						"x": 1,
+						"y": 1852,
+						"w": 708,
+						"h": 86
+					}
+				},
+				{
+					"filename": "next_bttn.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 146,
+						"h": 47
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 146,
+						"h": 47
+					},
+					"frame": {
+						"x": 711,
+						"y": 1852,
+						"w": 146,
+						"h": 47
+					}
+				}
+			]
+		},
+		{
+			"image": "assets/sprite/1_Day_Dragon_Tiger_SpriteSheet-2.png",
+			"format": "RGBA8888",
+			"size": {
+				"w": 2047,
+				"h": 2011
+			},
+			"scale": 1,
+			"frames": [
+				{
+					"filename": "trans.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1920,
+						"h": 1080
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1920,
+						"h": 1080
+					},
+					"frame": {
+						"x": 1,
+						"y": 1,
+						"w": 1920,
+						"h": 1080
+					}
+				},
+				{
+					"filename": "popup.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 1084,
+						"h": 723
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 1084,
+						"h": 723
+					},
+					"frame": {
+						"x": 1,
+						"y": 1083,
+						"w": 1084,
+						"h": 723
+					}
+				},
+				{
+					"filename": "choose_your_market.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 959,
+						"h": 424
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 959,
+						"h": 424
+					},
+					"frame": {
+						"x": 1087,
+						"y": 1083,
+						"w": 959,
+						"h": 424
+					}
+				},
+				{
+					"filename": "unAuth_method_14.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 878,
+						"h": 501
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 878,
+						"h": 501
+					},
+					"frame": {
+						"x": 1087,
+						"y": 1509,
+						"w": 878,
+						"h": 501
+					}
+				},
+				{
+					"filename": "popup_bg.png",
+					"rotated": false,
+					"trimmed": false,
+					"sourceSize": {
+						"w": 716,
+						"h": 180
+					},
+					"spriteSourceSize": {
+						"x": 0,
+						"y": 0,
+						"w": 716,
+						"h": 180
+					},
+					"frame": {
+						"x": 1,
+						"y": 1808,
+						"w": 716,
+						"h": 180
+					}
+				}
+			]
+		}
+	],
+	"meta": {
+		"app": "https://www.codeandweb.com/texturepacker",
+		"version": "3.0",
+		"smartupdate": "$TexturePacker:SmartUpdate:63eb0da130a2d54fd01b249c1d434996:ea7fb1745ef5570356de6beb4ab074a3:07fffac6ff88a29819d50df647d60a67$"
+	}
+}
